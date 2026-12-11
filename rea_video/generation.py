@@ -1209,7 +1209,7 @@ def checks(plan: dict, intent: dict, prompts: dict[str, str], notes: dict | None
     return out
 
 
-DEFAULT_MODEL = "minimax-h3"  # used until the user names a model or sets a usual one (prefs engine)
+DEFAULT_MODEL = "veo-3.1"  # used until the user names a model or sets a usual one (prefs engine)
 
 
 REWRITE_TEMPLATE = """You are an expert video-generation prompt engineer.
